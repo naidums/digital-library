@@ -1,0 +1,101 @@
+[
+ {
+  "title": "Atomic Habits",
+  "author": "James Clear",
+  "rating": 4.8,
+  "isbn": "9780735211292",
+  "year": 2018,
+  "genre": "Self-help",
+  "about": "Tiny changes, remarkable results: a practical system for building good habits."
+ },
+ {
+  "title": "The Pragmatic Programmer",
+  "author": "Andrew Hunt & David Thomas",
+  "rating": 4.7,
+  "isbn": "9780135957059",
+  "year": 2019,
+  "genre": "Technology",
+  "about": "Timeless advice on craft, tooling and thinking like a professional developer."
+ },
+ {
+  "title": "Dune",
+  "author": "Frank Herbert",
+  "rating": 4.6,
+  "isbn": "9780441172719",
+  "year": 1965,
+  "genre": "Sci-Fi",
+  "about": "A desert planet, a powerful spice and a young heir caught in an interstellar struggle."
+ },
+ {
+  "title": "Sapiens",
+  "author": "Yuval Noah Harari",
+  "rating": 4.5,
+  "isbn": "9780062316097",
+  "year": 2015,
+  "genre": "History",
+  "about": "A sweeping history of humankind from the Stone Age to the present."
+ },
+ {
+  "title": "The Alchemist",
+  "author": "Paulo Coelho",
+  "rating": 4.3,
+  "isbn": "9780062315007",
+  "year": 1988,
+  "genre": "Fiction",
+  "about": "A shepherd's journey toward his personal legend."
+ },
+ {
+  "title": "Clean Code",
+  "author": "Robert C. Martin",
+  "rating": 4.4,
+  "isbn": "9780132350884",
+  "year": 2008,
+  "genre": "Technology",
+  "about": "A handbook of agile software craftsmanship."
+ },
+ {
+  "title": "To Kill a Mockingbird",
+  "author": "Harper Lee",
+  "rating": 4.8,
+  "isbn": "9780061120084",
+  "year": 1960,
+  "genre": "Fiction",
+  "about": "A young girl watches her father defend a man wrongly accused in the Deep South."
+ },
+ {
+  "title": "Thinking, Fast and Slow",
+  "author": "Daniel Kahneman",
+  "rating": 4.4,
+  "isbn": "9780374533557",
+  "year": 2011,
+  "genre": "Psychology",
+  "about": "Two systems of thought and how they shape our judgments and decisions."
+ },
+ {
+  "title": "Dune Messiah",
+  "author": "Frank Herbert",
+  "rating": 4.0,
+  "isbn": "9780593098233",
+  "year": 1969,
+  "genre": "Sci-Fi",
+  "about": "Paul Atreides rules the galaxy, but power brings plots and prophecy."
+ },
+ {
+  "title": "Go Set a Watchman",
+  "author": "Harper Lee",
+  "rating": 3.6,
+  "isbn": "9780062409867",
+  "year": 2015,
+  "genre": "Fiction",
+  "about": "Scout returns to Maycomb as an adult and confronts her past."
+ },
+ {
+  "title": "Veronika Decides to Die",
+  "author": "Paulo Coelho",
+  "rating": 3.8,
+  "isbn": "9780061124266",
+  "year": 1998,
+  "genre": "Fiction",
+  "about": "A young woman's story of life, madness and second chances."
+ }
+]

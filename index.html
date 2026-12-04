@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Digital Library</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <h1>📚 Digital Library</h1>
+    <p>Browse books, authors and ratings.</p>
+    <div class="tabs" role="tablist">
+      <button id="tab-books" class="tab active" role="tab">Books</button>
+      <button id="tab-authors" class="tab" role="tab">By Author</button>
+    </div>
+    <div class="controls">
+      <input id="search" type="search" placeholder="Search title or author…" aria-label="Search">
+      <select id="genre" aria-label="Genre"><option value="">All genres</option></select>
+      <select id="sort" aria-label="Sort">
+        <option value="rating">Top rated</option>
+        <option value="title">Title A–Z</option>
+        <option value="year">Newest</option>
+      </select>
+    </div>
+  </header>
+  <main>
+    <p id="count" class="count"></p>
+    <section id="grid" class="grid"></section>
+  </main>
+  <div id="modal" class="modal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true">
+      <button id="close" class="close" aria-label="Close">×</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+  <footer>Covers from Open Library · Edit <code>books.json</code> to add books</footer>
+  <script src="script.js"></script>
+</body>
+</html>
