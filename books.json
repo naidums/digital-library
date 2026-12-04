@@ -1,101 +1,339 @@
 [
  {
-  "title": "Atomic Habits",
-  "author": "James Clear",
-  "rating": 4.8,
-  "isbn": "9780735211292",
-  "year": 2018,
-  "genre": "Self-help",
-  "about": "Tiny changes, remarkable results: a practical system for building good habits."
+  "title": "Badanika",
+  "author": "Arekapudi (Koduri) Kousalya Devi",
+  "genre": "Telugu Literature"
  },
  {
-  "title": "The Pragmatic Programmer",
-  "author": "Andrew Hunt & David Thomas",
-  "rating": 4.7,
-  "isbn": "9780135957059",
-  "year": 2019,
-  "genre": "Technology",
-  "about": "Timeless advice on craft, tooling and thinking like a professional developer."
+  "title": "Ramudiki Seeta Emavutundi",
+  "author": "Arudra",
+  "genre": "Telugu Literature"
  },
  {
-  "title": "Dune",
-  "author": "Frank Herbert",
-  "rating": 4.6,
-  "isbn": "9780441172719",
-  "year": 1965,
-  "genre": "Sci-Fi",
-  "about": "A desert planet, a powerful spice and a young heir caught in an interstellar struggle."
+  "title": "Mana Kaalam Buddhudu",
+  "author": "Arvind Yadav",
+  "genre": "Telugu Literature"
  },
  {
-  "title": "Sapiens",
-  "author": "Yuval Noah Harari",
-  "rating": 4.5,
-  "isbn": "9780062316097",
-  "year": 2015,
-  "genre": "History",
-  "about": "A sweeping history of humankind from the Stone Age to the present."
+  "title": "Ameena",
+  "author": "Chalam",
+  "genre": "Telugu Literature"
  },
  {
-  "title": "The Alchemist",
-  "author": "Paulo Coelho",
-  "rating": 4.3,
-  "isbn": "9780062315007",
-  "year": 1988,
-  "genre": "Fiction",
-  "about": "A shepherd's journey toward his personal legend."
+  "title": "Aruna",
+  "author": "Chalam",
+  "genre": "Telugu Literature"
  },
  {
-  "title": "Clean Code",
-  "author": "Robert C. Martin",
-  "rating": 4.4,
-  "isbn": "9780132350884",
-  "year": 2008,
-  "genre": "Technology",
-  "about": "A handbook of agile software craftsmanship."
+  "title": "Biddala Shikshana",
+  "author": "Chalam",
+  "genre": "Telugu Literature"
  },
  {
-  "title": "To Kill a Mockingbird",
-  "author": "Harper Lee",
-  "rating": 4.8,
-  "isbn": "9780061120084",
-  "year": 1960,
-  "genre": "Fiction",
-  "about": "A young girl watches her father defend a man wrongly accused in the Deep South."
+  "title": "Brahmanikam",
+  "author": "Chalam",
+  "genre": "Telugu Literature"
  },
  {
-  "title": "Thinking, Fast and Slow",
-  "author": "Daniel Kahneman",
-  "rating": 4.4,
-  "isbn": "9780374533557",
-  "year": 2011,
-  "genre": "Psychology",
-  "about": "Two systems of thought and how they shape our judgments and decisions."
+  "title": "Chalam Atmakatha",
+  "author": "Chalam",
+  "genre": "Telugu Literature"
  },
  {
-  "title": "Dune Messiah",
-  "author": "Frank Herbert",
-  "rating": 4.0,
-  "isbn": "9780593098233",
-  "year": 1969,
-  "genre": "Sci-Fi",
-  "about": "Paul Atreides rules the galaxy, but power brings plots and prophecy."
+  "title": "Daivamicchina Bharya",
+  "author": "Chalam",
+  "genre": "Telugu Literature"
  },
  {
-  "title": "Go Set a Watchman",
-  "author": "Harper Lee",
-  "rating": 3.6,
-  "isbn": "9780062409867",
-  "year": 2015,
-  "genre": "Fiction",
-  "about": "Scout returns to Maycomb as an adult and confronts her past."
+  "title": "Jeevithadarsham",
+  "author": "Chalam",
+  "genre": "Telugu Literature"
  },
  {
-  "title": "Veronika Decides to Die",
-  "author": "Paulo Coelho",
-  "rating": 3.8,
-  "isbn": "9780061124266",
-  "year": 1998,
-  "genre": "Fiction",
-  "about": "A young woman's story of life, madness and second chances."
+  "title": "Maidanam",
+  "author": "Chalam",
+  "genre": "Telugu Literature"
+ },
+ {
+  "title": "Martha",
+  "author": "Chalam",
+  "genre": "Telugu Literature"
+ },
+ {
+  "title": "Sasi Rekha",
+  "author": "Chalam",
+  "genre": "Telugu Literature"
+ },
+ {
+  "title": "Stri",
+  "author": "Chalam",
+  "genre": "Telugu Literature"
+ },
+ {
+  "title": "Vivaham",
+  "author": "Chalam",
+  "genre": "Telugu Literature"
+ },
+ {
+  "title": "Athadu Adavini Jayinchadu",
+  "author": "Dr Kesava Reddy",
+  "genre": "Telugu Literature"
+ },
+ {
+  "title": "Banisalu Bhagavanuvacha",
+  "author": "Dr Kesava Reddy",
+  "genre": "Telugu Literature"
+ },
+ {
+  "title": "Chivari Gudise",
+  "author": "Dr Kesava Reddy",
+  "genre": "Telugu Literature"
+ },
+ {
+  "title": "City Beautiful",
+  "author": "Dr Kesava Reddy",
+  "genre": "Telugu Literature"
+ },
+ {
+  "title": "Incredible Goddess",
+  "author": "Dr Kesava Reddy",
+  "genre": "Telugu Literature"
+ },
+ {
+  "title": "Moogavani Pillanagrovi",
+  "author": "Dr Kesava Reddy",
+  "genre": "Telugu Literature"
+ },
+ {
+  "title": "Munemma",
+  "author": "Dr Kesava Reddy",
+  "genre": "Telugu Literature"
+ },
+ {
+  "title": "Padnalugu Vandala Nalabhai Rendu Nimishalu",
+  "author": "Dr Kesava Reddy",
+  "genre": "Telugu Literature"
+ },
+ {
+  "title": "Ramudundadu Rajjivundadi",
+  "author": "Dr Kesava Reddy",
+  "genre": "Telugu Literature"
+ },
+ {
+  "title": "Smashaanam Dunneru",
+  "author": "Dr Kesava Reddy",
+  "genre": "Telugu Literature"
+ },
+ {
+  "title": "Donga Saara",
+  "author": "Endapalli Bharathi",
+  "genre": "Telugu Literature"
+ },
+ {
+  "title": "Punah Srushtiki Puriti Noppulu",
+  "author": "Kasturi Muralikrishna",
+  "genre": "Telugu Literature"
+ },
+ {
+  "title": "Oka Vennela Raatri",
+  "author": "Kommuri Sambasiva Rao",
+  "genre": "Telugu Literature"
+ },
+ {
+  "title": "Gorintaku",
+  "author": "Kommuri Venugopala Rao",
+  "genre": "Telugu Literature"
+ },
+ {
+  "title": "Medalo Needalu",
+  "author": "Kommuri Venugopala Rao",
+  "genre": "Telugu Literature"
+ },
+ {
+  "title": "Pasupu Kumkuma",
+  "author": "Kommuri Venugopala Rao",
+  "genre": "Telugu Literature"
+ },
+ {
+  "title": "Sankellu – Pilla Donga",
+  "author": "Kommuri Venugopala Rao",
+  "genre": "Telugu Literature"
+ },
+ {
+  "title": "Vennela Vonikindi",
+  "author": "Kommuri Venugopala Rao",
+  "genre": "Telugu Literature"
+ },
+ {
+  "title": "Viraji",
+  "author": "Kommuri Venugopala Rao",
+  "genre": "Telugu Literature"
+ },
+ {
+  "title": "Bomma Borusu",
+  "author": "Krishna Sahithi",
+  "genre": "Telugu Literature"
+ },
+ {
+  "title": "Silakam Dabba",
+  "author": "Medi Chaitanya",
+  "genre": "Telugu Literature"
+ },
+ {
+  "title": "Premaku Pattabhishekam",
+  "author": "N Poojitha",
+  "genre": "Telugu Literature"
+ },
+ {
+  "title": "Prati Guruvaram",
+  "author": "N.R. Chandur",
+  "genre": "Telugu Literature"
+ },
+ {
+  "title": "Jigiri",
+  "author": "Peddinti Ashok Kumar",
+  "genre": "Telugu Literature"
+ },
+ {
+  "title": "Krishna Paksham - Shukla Paksham",
+  "author": "Potturi Vijayalakshmi",
+  "genre": "Telugu Literature"
+ },
+ {
+  "title": "Shankar Rao Pelli",
+  "author": "Potturi Vijayalakshmi",
+  "genre": "Telugu Literature"
+ },
+ {
+  "title": "Preminchani Preyasi",
+  "author": "Potturi Vijayalakshmi",
+  "genre": "Telugu Literature"
+ },
+ {
+  "title": "Srirastu Subhamastu",
+  "author": "Potturi Vijayalakshmi",
+  "genre": "Telugu Literature"
+ },
+ {
+  "title": "Balipeetham",
+  "author": "Ranganayakamma",
+  "genre": "Telugu Literature"
+ },
+ {
+  "title": "Koolina Godalu",
+  "author": "Ranganayakamma",
+  "genre": "Telugu Literature"
+ },
+ {
+  "title": "Sweet Home",
+  "author": "Ranganayakamma",
+  "genre": "Telugu Literature"
+ },
+ {
+  "title": "Savaari Kathalu",
+  "author": "Sanjay Khan",
+  "genre": "Telugu Literature"
+ },
+ {
+  "title": "Rangula Ratnam",
+  "author": "Vamsi",
+  "genre": "Telugu Literature"
+ },
+ {
+  "title": "Ravvalakonda",
+  "author": "Vamsi",
+  "genre": "Telugu Literature"
+ },
+ {
+  "title": "Vennela Bomma",
+  "author": "Vamsi",
+  "genre": "Telugu Literature"
+ },
+ {
+  "title": "Kalasi Nadicharu",
+  "author": "Vijay Uppuluri",
+  "genre": "Telugu Literature"
+ },
+ {
+  "title": "Pottelu",
+  "author": "Vivek Lankamala",
+  "genre": "Telugu Literature"
+ },
+ {
+  "title": "Ardha Sthitha",
+  "author": "Yaddanapudi Sulochana Rani",
+  "genre": "Telugu Literature"
+ },
+ {
+  "title": "Avyaktam",
+  "author": "Yaddanapudi Sulochana Rani",
+  "genre": "Telugu Literature",
+  "year": 1995
+ },
+ {
+  "title": "Cheekatilo Chirudeepam",
+  "author": "Yaddanapudi Sulochana Rani",
+  "genre": "Telugu Literature"
+ },
+ {
+  "title": "Jahnavi",
+  "author": "Yaddanapudi Sulochana Rani",
+  "genre": "Telugu Literature"
+ },
+ {
+  "title": "Jeevana Sourabham",
+  "author": "Yaddanapudi Sulochana Rani",
+  "genre": "Telugu Literature"
+ },
+ {
+  "title": "Jeevanageetham",
+  "author": "Yaddanapudi Sulochana Rani",
+  "genre": "Telugu Literature"
+ },
+ {
+  "title": "Keerthikireetalu",
+  "author": "Yaddanapudi Sulochana Rani",
+  "genre": "Telugu Literature"
+ },
+ {
+  "title": "Krishnalohita",
+  "author": "Yaddanapudi Sulochana Rani",
+  "genre": "Telugu Literature"
+ },
+ {
+  "title": "Manobhirama",
+  "author": "Yaddanapudi Sulochana Rani",
+  "genre": "Telugu Literature"
+ },
+ {
+  "title": "Meena-1,2",
+  "author": "Yaddanapudi Sulochana Rani",
+  "genre": "Telugu Literature"
+ },
+ {
+  "title": "Prema",
+  "author": "Yaddanapudi Sulochana Rani",
+  "genre": "Telugu Literature"
+ },
+ {
+  "title": "Priyasakhi",
+  "author": "Yaddanapudi Sulochana Rani",
+  "genre": "Telugu Literature",
+  "year": 1986
+ },
+ {
+  "title": "Rutuvulu Navvayi",
+  "author": "Yaddanapudi Sulochana Rani",
+  "genre": "Telugu Literature"
+ },
+ {
+  "title": "Secretary",
+  "author": "Yaddanapudi Sulochana Rani",
+  "genre": "Telugu Literature"
+ },
+ {
+  "title": "Vijetha",
+  "author": "Yaddanapudi Sulochana Rani",
+  "genre": "Telugu Literature"
  }
 ]
